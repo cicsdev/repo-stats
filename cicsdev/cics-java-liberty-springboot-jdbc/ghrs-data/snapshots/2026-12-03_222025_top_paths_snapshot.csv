@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cicsdev/cics-java-liberty-springboot-jdbc,8,3
+/cicsdev/cics-java-liberty-springboot-jdbc/pulls,3,3
+/cicsdev/cics-java-liberty-springboot-jdbc/actions/runs/44782613811,3,1
+/cicsdev/cics-java-liberty-springboot-jdbc/actions/workflows/build.yaml,3,1
+/cicsdev/cics-java-liberty-springboot-jdbc/actions/runs/46648736410,2,1
+/cicsdev/cics-java-liberty-springboot-jdbc/actions/runs/44782613811/job/136448983557,1,1
+/cicsdev/cics-java-liberty-springboot-jdbc/actions/runs/44782613811/job/136458993869,1,1
+/cicsdev/cics-java-liberty-springboot-jdbc/blob/main/README.md,1,1
+/cicsdev/cics-java-liberty-springboot-jdbc/compare/idh/jdbc-v4-query-varargs,1,1
+/cicsdev/cics-java-liberty-springboot-jdbc/compare/idh/v3-codeowners-review-date,1,1

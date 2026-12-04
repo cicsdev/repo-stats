@@ -1,0 +1,10 @@
+url_path,views_total,views_unique
+/cicsdev/cics-java-liberty-springboot-jpa,2,2
+/cicsdev/cics-java-liberty-springboot-jpa/compare/idh/main-remove-preview-notes,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/compare/idh/v3-codeowners-review-date,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/compare/idh/v4-codeowners-review-date,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/compare/idh/v4-remove-preview-notes,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/compare/springboot/v3...idh/v3-codeowners-review-date,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/compare/springboot/v4...idh/v4-codeowners-review-date,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/compare/springboot/v4...idh/v4-remove-preview-notes,1,1
+/cicsdev/cics-java-liberty-springboot-jpa/pull/18,1,1

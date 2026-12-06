@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cicsdev/cics-java-liberty-springboot-kafka,16,3
+/cicsdev/cics-java-liberty-springboot-kafka/tree/springboot/v3,5,2
+/cicsdev/cics-java-liberty-springboot-kafka/tree/springboot/v4,4,3
+/cicsdev/cics-java-liberty-springboot-kafka/pull/24,4,2
+/cicsdev/cics-java-liberty-springboot-kafka/branches,3,1
+/cicsdev/cics-java-liberty-springboot-kafka/tree/springboot/v4/etc/config/liberty,2,2
+/cicsdev/cics-java-liberty-springboot-kafka/actions/runs/47386286825,1,1
+/cicsdev/cics-java-liberty-springboot-kafka/actions/runs/47386286825/job/145227369532,1,1
+/cicsdev/cics-java-liberty-springboot-kafka/blob/springboot/v3/etc/config/liberty/server.xml,1,1
+/cicsdev/cics-java-liberty-springboot-kafka/blob/springboot/v4/cics-java-liberty-springboot-kafka-app/build.gradle,1,1

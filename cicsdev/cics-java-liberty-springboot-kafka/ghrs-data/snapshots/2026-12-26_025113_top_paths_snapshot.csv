@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cicsdev/cics-java-liberty-springboot-kafka,7,4
+/cicsdev/cics-java-liberty-springboot-kafka/pulls,4,1
+/cicsdev/cics-java-liberty-springboot-kafka/tree/springboot/v4,2,2
+/cicsdev/cics-java-liberty-springboot-kafka/tree/main,2,1
+/cicsdev/cics-java-liberty-springboot-kafka/tree/main/.github,2,1
+/cicsdev/cics-java-liberty-springboot-kafka/tree/main/.github/workflows,2,1
+/cicsdev/cics-java-liberty-springboot-kafka/blob/springboot/v4/cics-java-liberty-springboot-kafka-app/src/main/java/com/ibm/cicsdev/springboot/kafka/KafkaApplication.java,1,1
+/cicsdev/cics-java-liberty-springboot-kafka/blob/springboot/v4/cics-java-liberty-springboot-kafka-app/src/main/java/com/ibm/cicsdev/springboot/kafka/KafkaBatchConfig.java,1,1
+/cicsdev/cics-java-liberty-springboot-kafka/blob/springboot/v4/cics-java-liberty-springboot-kafka-app/src/main/java/com/ibm/cicsdev/springboot/kafka/KafkaConsumerService.java,1,1
+/cicsdev/cics-java-liberty-springboot-kafka/blob/springboot/v4/cics-java-liberty-springboot-kafka-app/src/main/java/com/ibm/cicsdev/springboot/kafka/KafkaController.java,1,1
